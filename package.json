@@ -1,0 +1,16 @@
+{
+  "name": "playwright-tests",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "pw-test --debug",
+    "ci:test": "npx playwright install && npx playwright test --reporter=list,html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^20.6.0"
+  }
+}
