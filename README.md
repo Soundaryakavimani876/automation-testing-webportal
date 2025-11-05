@@ -61,5 +61,4 @@ Want more?
 
 - I can add a shared `BasePage` class, test fixtures for authenticated sessions, or examples of negative tests (invalid login). Tell me which you'd like next.
 
-Thanks
-Soundarya
+
